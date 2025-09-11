@@ -76,8 +76,7 @@ cd ../../
 # --------------------------
 if [ ! -d "AdventureCoin" ]; then
     echo -e "${GREEN}>>> Cloning AdventureCoin...${RESET}"
-    # git clone https://github.com/AdventureCoin-ADVC/AdventureCoin.git
-    git clone https://github.com/CryptoDevelopmentServices/AdventureCoin.git
+    git clone https://github.com/AdventureCoin-ADVC/AdventureCoin.git
 else
     echo -e "${GREEN}>>> Updating AdventureCoin...${RESET}"
     cd AdventureCoin && git pull && cd ..
@@ -91,19 +90,6 @@ cd AdventureCoin
 
 chmod +x share/genbuild.sh
 chmod +x autogen.sh
-
-# --------------------------
-# Detect GCC version and apply fixes
-# --------------------------
-GCC_VER=$($CXX -dumpversion | cut -d. -f1)
-echo -e "${GREEN}>>> Detected g++ version: $GCC_VER ${RESET}"
-
-if [ "$GCC_VER" -ge 13 ]; then
-    echo -e "${CYAN}Applying GCC 13+ compatibility flags...${RESET}"
-    export CXXFLAGS="$CXXFLAGS -std=c++17 -DADVC_GCC13_FIX"
-fi
-
-
 ./autogen.sh
 
 CONFIGURE_ARGS="LDFLAGS=-L${BDB_PREFIX}/lib/ CPPFLAGS=-I${BDB_PREFIX}/include/"
