@@ -1,6 +1,6 @@
-## 🚀 AdventureCoin Build Scripts
+## 🚀 DogecoinEV Build Scripts
 
-This interactive Bash script automates building AdventureCoin's daemon and Qt wallet on **Ubuntu-based systems** and **macOS**. It includes full support for advanced packaging, launcher creation, and Berkeley DB patching. Perfect for developers and users who want to build or distribute AdventureCoin with minimal effort.
+This interactive Bash script automates building DogecoinEV's daemon and Qt wallet on **Ubuntu-based systems** and **macOS**. It includes full support for advanced packaging, launcher creation, and Berkeley DB patching. Perfect for developers and users who want to build or distribute DogecoinEV with minimal effort.
 
 # advc-build-scripts
 
@@ -34,7 +34,7 @@ This interactive Bash script automates building AdventureCoin's daemon and Qt wa
 
 ✅ Source Handling:
 
-* Clones the latest AdventureCoin repo (or updates if already cloned)
+* Clones the latest DogecoinEV repo (or updates if already cloned)
 * Fully automates autogen and configure steps
 
 ✅ Qt Wallet Launcher Integration (Ubuntu Only):
@@ -55,12 +55,12 @@ compiled_wallets_macos/     # macOS
 
 > Possible files include:
 
-* `adventurecoind`, `adventurecoin-cli`, `adventurecoin-tx`, `adventurecoin-qt`
-* `adventurecoin_wallet.tar.gz` (if selected)
-* `adventurecoin_wallet.deb` (CLI+Daemon wallet)
-* `adventurecoin-qt-launcher.deb` (Full desktop `.deb` for Qt wallet)
-* `AdventureCoin-Qt.dmg` (Full macOS drag-and-drop installer)
-* `AdventureCoin-Qt.app` (Native macOS app bundle)
+* `dogecoinevd`, `dogecoinev-cli`, `dogecoinev-tx`, `dogecoinev-qt`
+* `dogecoinev_wallet.tar.gz` (if selected)
+* `dogecoinev_wallet.deb` (CLI+Daemon wallet)
+* `dogecoinev-qt-launcher.deb` (Full desktop `.deb` for Qt wallet)
+* `DogecoinEV-Qt.dmg` (Full macOS drag-and-drop installer)
+* `DogecoinEV-Qt.app` (Native macOS app bundle)
 
 ---
 
@@ -90,15 +90,15 @@ Script auto-installs all required dependencies, including:
 ### Ubuntu:
 
 ```bash
-chmod +x build_adventurecoin_ubuntu.sh
-./build_adventurecoin_ubuntu.sh
+chmod +x build_dogecoinev_ubuntu.sh
+./build_dogecoinev_ubuntu.sh
 ```
 
 ### macOS:
 
 ```bash
-chmod +x build_adventurecoin_mac.sh
-./build_adventurecoin_mac.sh
+chmod +x build_dogecoinev_mac.sh
+./build_dogecoinev_mac.sh
 ```
 
 Just follow the prompts to customize your build. The script handles everything else!
